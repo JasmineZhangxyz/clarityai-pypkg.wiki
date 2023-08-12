@@ -24,7 +24,7 @@ For specific examples of how to use ClarityAI's functions, please refer [here](h
 
 ### class AttentionMapGenerator:
 
-Creates attention maps for layers of a CNN. Useful in visualizing which parts of an image the model is focusing on when making its prediction.
+Creates attention maps for layers of a CNN.
 
 Attributes:
 * model (tf.keras.Model): The loaded CNN model used for generating attention maps.
@@ -66,4 +66,33 @@ Args:
 ```python
 # plot the generated heatmaps
 generator.plot_heatmaps(heatmaps)
+```
+
+### class SaliencyMapGenerator:
+Creates saliency maps for a CNN.
+
+Attributes:
+* model (tf.keras.Model): The loaded CNN model used for generating a saliency map.
+
+Methods:
+* __init__(model_path): Initializes the SaliencyMapGenerator with a pre-trained CNN model.
+
+* generate_saliency_map(img): Generates a saliency map for the input image.
+
+```python
+# run saliency map generator
+saliency_map_generator = SaliencyMapGenerator(model_path)
+```
+
+### generate_saliency_map(self, img):
+Generates a saliency map for the input image.
+
+Args:
+* img (numpy.ndarray): Input image as a NumPy array.
+
+Returns: None
+
+```python
+# generate and display the saliency map for the input image
+saliency_map_generator.generate_saliency_map(input_image)
 ```
