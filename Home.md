@@ -9,7 +9,7 @@ Prerequisites: Python 3.6 or higher
 
 You can install ClarityAI using pip:
 ```
-pip install clarityai
+pip install ClarityAI==1.0.0
 ```
 
 Once installed, you can import ClarityAI and start using its features:
