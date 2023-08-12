@@ -21,6 +21,7 @@ import clarityai
 For specific examples of how to use ClarityAI's functions, please refer [here](https://github.com/JasmineZhangxyz/clarityai-pypkg/blob/main/examples/example.ipynb).
 
 ## Functions and Classes
+For full documentation on functions and classes, please refer to __ and __.
 
 ### class AttentionMapGenerator:
 
