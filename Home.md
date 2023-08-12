@@ -27,17 +27,14 @@ For specific examples of how to use ClarityAI's functions, please refer [here](h
 Creates attention maps for layers of a CNN. Useful in visualizing which parts of an image the model is focusing on when making its prediction.
 
 Attributes:
-    model (tf.keras.Model): The loaded CNN model used for generating attention maps.
+* model (tf.keras.Model): The loaded CNN model used for generating attention maps.
 
 Methods:
-    __init__(model_path):
-        Initializes the AttentionMapGenerator with a pre-trained CNN model.
+* __init__(model_path): Initializes the AttentionMapGenerator with a pre-trained CNN model.
 
-    generate_heatmaps(img, layer_indices):
-        Generates attention heatmaps for specified layers of the model.
+* generate_heatmaps(img, layer_indices): Generates attention heatmaps for specified layers of the model.
 
-    plot_heatmaps(heatmaps):
-        Plots and displays a grid of attention heatmaps.
+* plot_heatmaps(heatmaps): Plots and displays a grid of attention heatmaps.
 
 ```python
 # run attention map generator
@@ -48,11 +45,11 @@ generator = AttentionMapGenerator(model_path)
 Generates attention heatmaps for specified layers of the model.
 
 Args:
-    img (numpy.ndarray): Input image for generating heatmaps.
-    layer_indices (list): List of layer indices to generate heatmaps for.
+* img (numpy.ndarray): Input image for generating heatmaps.
+* layer_indices (list): List of layer indices to generate heatmaps for.
 
 Returns:
-    list: List of attention heatmaps.
+* list: List of attention heatmaps.
 
 ```python
 # generate heatmaps for specific layer indices (e.g., layers 0 and 3)
@@ -64,7 +61,7 @@ heatmaps = generator.generate_heatmaps(input_image, layer_indices)
 Plots and displays a grid of attention heatmaps.
 
 Args:
-    heatmaps (list): List of attention heatmaps to be plotted.
+* heatmaps (list): List of attention heatmaps to be plotted.
 
 ```python
 # plot the generated heatmaps
